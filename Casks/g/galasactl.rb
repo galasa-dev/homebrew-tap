@@ -7,10 +7,10 @@
 cask "galasactl" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "1.2.0"
+  version "2.0.0"
   # Create the sha256 using shasum --algorithm 256 <file>
-  sha256 arm:   "06e599e5ee584d8f543131e55c0720dc5ab694df39d83898b4275a49ab1ed402",
-         intel: "3e3b1df84b283ef7ade8f623aa03201bcf7082426a59936dc532ca0c7f559413"
+  sha256 arm:   "863fb18bca7537dad892ed7d1a14819d8fef40a2e021dfc74f7e990ec162f851",
+         intel: "03004e65a89a412f93f1cf6ec95610d939a40b81a89beaed9dfd4962b4f3a6dd"
 
   url "https://github.com/galasa-dev/galasa/releases/download/v#{version}/galasactl-darwin-#{arch}",
       verified: "github.com/galasa-dev/galasa/releases/"
